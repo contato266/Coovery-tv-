@@ -2,6 +2,12 @@
 
 All notable product changes are recorded in this document.
 
+## [1.0.94]
+
+### Changed
+
+- Movie and series covers that have not loaded yet show the gray Coovery mark.
+
 ## [1.0.93]
 
 ### Changed
